@@ -21,7 +21,7 @@ def generate_recipe(ingredients, cuisine, diet, servings):
     Give a title, cooking time, ingredient list with quantities and numbered steps.
     """
     response = get_client().models.generate_content(
-        model="gemini-3.8-flash", contents=prompt
+        model="gemini-2.5-flash-lite", contents=prompt
     )
     return response.text
 
